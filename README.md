@@ -1,8 +1,22 @@
 # WebMCP developer resources
 
-This WebMCP developer resource hub helps web developers choose a learning path and verify what a source actually supports. Instead of another flat link collection, it compares specifications, browser guidance, community tools and implementation evidence. Use it when you need to distinguish WebMCP from server-side MCP, select a first action, or work out why an example uses a different API from your browser.
+Find the right source for the task you are doing: learn WebMCP, build an action, debug an implementation or review security. Each entry explains what it helps with and what it does not prove.
 
-The original material includes an architecture comparison, three task-based learning paths, a source-selection rubric, a compatibility worksheet and answers to common implementation questions. Official references are separated from community examples. Every recommendation explains its purpose and limits.
+**[Open the searchable developer hub](https://raghav453.github.io/webmcp-developer-resources/)** · [Annotated references](RESOURCES.md) · [Learning paths](docs/learning-paths.md) · [WebMCP vs MCP](docs/webmcp-vs-mcp.md)
+
+[![Task-based WebMCP developer resource hub](preview.png)](https://raghav453.github.io/webmcp-developer-resources/)
+
+## Start with your task
+
+| I need to… | Start here |
+| --- | --- |
+| Understand WebMCP and server-side MCP | [Architecture comparison](https://raghav453.github.io/webmcp-developer-resources/#architecture) |
+| Run a JavaScript tool | [Validated catalogue example](https://raghav453.github.io/webmcp-action-examples/?example=catalog) |
+| Inspect schemas and invalid input | [Interactive playground](https://raghav453.github.io/webmcp-interactive-playground/) |
+| Record readiness evidence | [Browser worksheet](https://raghav453.github.io/webmcp-readiness-checklist/) |
+| Review authorization and replay cases | [Security matrix](https://raghav453.github.io/webmcp-security-checklist/) |
+
+The hub works without an account or installation. Search/filter controls run locally; the references remain readable without JavaScript. [Download the annotated resource data](resources.json) for reuse.
 
 ## Pick a path
 
@@ -14,7 +28,7 @@ The original material includes an architecture comparison, three task-based lear
 
 A website can expose structured tasks that a compatible caller discovers and invokes in a browsing context. Useful examples include searching the site's catalogue or preparing a validated form. WebMCP does not turn arbitrary pages into authorized tools and is not a generic server transport for every MCP client.
 
-Reviewed 19 November 2026 against the [13 November WebMCP draft](https://webmachinelearning.github.io/webmcp/). This community-group draft is experimental and is not a W3C Standard. Its JavaScript surface is `document.modelContext`, asynchronous `registerTool`, and registration cleanup through an AbortSignal. Chrome implementations and older examples may use another API revision. Record the actual browser, flags or trial, and observed API before assessing compatibility. A polyfill test does not prove browser-agent interoperability.
+Reviewed 30 November 2026 against the [current WebMCP draft](https://webmachinelearning.github.io/webmcp/). This community-group draft is experimental and is not a W3C Standard. Its JavaScript surface is `document.modelContext`, asynchronous `registerTool`, and registration cleanup through an AbortSignal. Chrome implementations and older examples may use another API revision. Record the actual browser, flags or trial, and observed API before assessing compatibility. A polyfill test does not prove browser-agent interoperability.
 
 ## Try an implementation
 

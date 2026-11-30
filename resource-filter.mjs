@@ -1,0 +1,3 @@
+const cards=[...document.querySelectorAll('[data-tasks]')],search=document.getElementById('search');let task='all';
+function filter(){const query=search.value.trim().toLowerCase();for(const card of cards)card.hidden=!(task==='all'||card.dataset.tasks.split(' ').includes(task))||!card.dataset.search.includes(query);const n=cards.filter(card=>!card.hidden).length;document.getElementById('resource-count').textContent=n+' resources shown.';document.getElementById('empty').hidden=n>0;}
+search.addEventListener('input',filter);for(const button of document.querySelectorAll('[data-task]'))button.addEventListener('click',()=>{task=button.dataset.task;for(const b of document.querySelectorAll('[data-task]'))b.setAttribute('aria-pressed',String(b===button));filter();});

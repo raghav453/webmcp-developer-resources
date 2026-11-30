@@ -1,0 +1,153 @@
+[
+  {
+    "title": "WebMCP draft",
+    "url": "https://webmachinelearning.github.io/webmcp/",
+    "type": "Primary specification",
+    "tasks": [
+      "learn",
+      "build"
+    ],
+    "use": "Check IDL, registration, discovery and lifecycle definitions.",
+    "limit": "Evolving Community Group draft. Implementation may expose another revision.",
+    "reviewed": "2026-11-30"
+  },
+  {
+    "title": "Chrome WebMCP setup",
+    "url": "https://developer.chrome.com/docs/ai/webmcp",
+    "type": "Browser guidance",
+    "tasks": [
+      "learn",
+      "build"
+    ],
+    "use": "Configure a supported browser, trial or local test environment.",
+    "limit": "Browser-specific support; availability is not universal.",
+    "reviewed": "2026-11-30"
+  },
+  {
+    "title": "Chrome imperative API",
+    "url": "https://developer.chrome.com/docs/ai/webmcp/imperative-api",
+    "type": "Browser guidance",
+    "tasks": [
+      "build",
+      "test"
+    ],
+    "use": "Compare registration, cleanup, inputs and execution with your runtime.",
+    "limit": "Record the browser version and API revision before copying.",
+    "reviewed": "2026-11-30"
+  },
+  {
+    "title": "Chrome secure tools",
+    "url": "https://developer.chrome.com/docs/ai/webmcp/secure-tools?hl=en",
+    "type": "Browser guidance",
+    "tasks": [
+      "security"
+    ],
+    "use": "Review tool descriptions, hints and security boundaries.",
+    "limit": "Hints do not enforce server authorization or consent.",
+    "reviewed": "2026-11-30"
+  },
+  {
+    "title": "W3C WebMCP polyfill",
+    "url": "https://github.com/w3c-oss/webmcp-polyfill",
+    "type": "Open-source experiment",
+    "tasks": [
+      "build",
+      "test"
+    ],
+    "use": "Try draft tool registration and execution in a pinned library.",
+    "limit": "0.2.0 introduces Tool objects. Library execution is not native-agent proof.",
+    "reviewed": "2026-11-30"
+  },
+  {
+    "title": "Chrome React hook",
+    "url": "https://github.com/GoogleChromeLabs/use-webmcp-tool",
+    "type": "Open-source library",
+    "tasks": [
+      "build"
+    ],
+    "use": "Tie imperative registration and cleanup to a React component.",
+    "limit": "Check the package release and feature detection. No support in every browser.",
+    "reviewed": "2026-11-30"
+  },
+  {
+    "title": "WebMCP React library",
+    "url": "https://github.com/agentcathq/webmcp-react",
+    "type": "Open-source library",
+    "tasks": [
+      "build",
+      "test"
+    ],
+    "use": "Review React lifecycle and version migration examples.",
+    "limit": "Package release and transport behavior must match your environment.",
+    "reviewed": "2026-11-30"
+  },
+  {
+    "title": "WebMCP vs server-side MCP",
+    "url": "https://raghav453.github.io/webmcp-developer-resources/#architecture",
+    "type": "Original comparison",
+    "tasks": [
+      "learn"
+    ],
+    "use": "Choose browser-context actions versus a host/client/server integration.",
+    "limit": "Architecture does not prove browser or client availability.",
+    "reviewed": "2026-11-30"
+  },
+  {
+    "title": "JavaScript action examples",
+    "url": "https://raghav453.github.io/webmcp-action-examples/",
+    "type": "Runnable companion",
+    "tasks": [
+      "build",
+      "test"
+    ],
+    "use": "Run bounded search, availability and local approval handlers.",
+    "limit": "Fictional data; experimental polyfill execution, native agent unverified.",
+    "reviewed": "2026-11-30"
+  },
+  {
+    "title": "Interactive playground",
+    "url": "https://raghav453.github.io/webmcp-interactive-playground/",
+    "type": "Runnable companion",
+    "tasks": [
+      "learn",
+      "test"
+    ],
+    "use": "Inspect schemas and compare valid, invalid and canceled actions.",
+    "limit": "Explicit manual/polyfill paths; no server authorization demo.",
+    "reviewed": "2026-11-30"
+  },
+  {
+    "title": "Readiness evidence worksheet",
+    "url": "https://raghav453.github.io/webmcp-readiness-checklist/",
+    "type": "Original review workflow",
+    "tasks": [
+      "test"
+    ],
+    "use": "Export release gates and review missing runtime evidence.",
+    "limit": "Completeness checking is not verification of your evidence.",
+    "reviewed": "2026-11-30"
+  },
+  {
+    "title": "Security test matrix",
+    "url": "https://raghav453.github.io/webmcp-security-checklist/",
+    "type": "Original negative-test workflow",
+    "tasks": [
+      "security",
+      "test"
+    ],
+    "use": "Download 15 authorization, approval and replay test scenarios.",
+    "limit": "You execute the tests against an isolated service you control.",
+    "reviewed": "2026-11-30"
+  },
+  {
+    "title": "WebMCP browser-tools explainer",
+    "url": "https://webmcply.com/video-library/second-interface",
+    "type": "WebMCPly educational video",
+    "tasks": [
+      "learn"
+    ],
+    "use": "Watch a 72-second visual introduction with captions and transcript.",
+    "limit": "Educational illustration for an evolving draft; product remains pre-launch.",
+    "reviewed": "2026-11-30"
+  }
+]
