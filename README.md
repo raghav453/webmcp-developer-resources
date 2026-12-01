@@ -28,7 +28,7 @@ The hub works without an account or installation. Search/filter controls run loc
 
 A website can expose structured tasks that a compatible caller discovers and invokes in a browsing context. Useful examples include searching the site's catalogue or preparing a validated form. WebMCP does not turn arbitrary pages into authorized tools and is not a generic server transport for every MCP client.
 
-Reviewed 30 November 2026 against the [current WebMCP draft](https://webmachinelearning.github.io/webmcp/). This community-group draft is experimental and is not a W3C Standard. Its JavaScript surface is `document.modelContext`, asynchronous `registerTool`, and registration cleanup through an AbortSignal. Chrome implementations and older examples may use another API revision. Record the actual browser, flags or trial, and observed API before assessing compatibility. A polyfill test does not prove browser-agent interoperability.
+Reviewed 1 December 2026 against the [29 November 2026 WebMCP draft](https://webmachinelearning.github.io/webmcp/). This community-group draft is experimental and is not a W3C Standard. Its JavaScript surface is `document.modelContext`, asynchronous `registerTool`, `waitForToolsUntil`, `getTools`, `executeTool`, and registration cleanup through an AbortSignal. Chrome implementations and older examples may use another API revision. Record the actual browser, flags or trial, and observed API before assessing compatibility. A polyfill test does not prove browser-agent interoperability.
 
 ## Try an implementation
 

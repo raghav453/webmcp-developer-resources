@@ -2,7 +2,7 @@
 
 ## Is WebMCP a finished W3C Standard?
 
-The reviewed 13 November 2026 document is a community-group draft, not a W3C Standard. Recheck its publication status when using this guide later.
+The reviewed 29 November 2026 document is a community-group draft, not a W3C Standard. Recheck its publication status when using this guide later.
 
 ## Does WebMCP work in every browser or AI agent?
 

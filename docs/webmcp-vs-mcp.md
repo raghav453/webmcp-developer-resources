@@ -37,4 +37,4 @@ A crawl sees content and perhaps source hints. It may not run the same browser f
 
 Publish the supported action contract, access rules, compatibility setup, tested outcomes and failure/confirmation behavior. For a pre-launch service, distinguish proposed workflow from an available integration. Neither architecture promises search ranking or agent recommendations.
 
-Sources: [WebMCP draft](https://webmachinelearning.github.io/webmcp/), [Chrome comparison](https://developer.chrome.com/docs/ai/webmcp/compare-mcp), [MCP architecture](https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture). Reviewed 19 November 2026.
+Sources: [WebMCP draft](https://webmachinelearning.github.io/webmcp/), [Chrome comparison](https://developer.chrome.com/docs/ai/webmcp/compare-mcp), [MCP architecture](https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture). Reviewed 1 December 2026.
