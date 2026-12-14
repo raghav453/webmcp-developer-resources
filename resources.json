@@ -149,5 +149,17 @@
     "use": "Watch a 72-second visual introduction with captions and transcript.",
     "limit": "Educational illustration for an evolving draft; product remains pre-launch.",
     "reviewed": "2026-12-01"
+  },
+  {
+    "title": "WebMCPly MCP Directory",
+    "url": "https://webmcply.com/mcp-directory",
+    "type": "WebMCPly MCP server directory",
+    "tasks": [
+      "learn",
+      "build"
+    ],
+    "use": "Discover MCP servers for AI agents by category, capability, or task.",
+    "limit": "Directory index for MCP servers and setup details; verify server trust independently.",
+    "reviewed": "2026-12-14"
   }
 ]
